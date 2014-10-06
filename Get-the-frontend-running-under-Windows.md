@@ -3,9 +3,9 @@
 + Install Git, e.g. from [here](https://github.com/).
 + Shell: npm install -g grunt-cli
 + Shell: npm install -g bower
-+ Git-Shell: git clone https://github.com/LinDA-tools/r2r-designer.git
 + install gem (??)
 + install compass (??)
++ Git-Shell: git clone https://github.com/LinDA-tools/r2r-designer.git
 + Git-Shell: npm install 
 + Git-Shell: bower install
 + Shell: grunt serve
