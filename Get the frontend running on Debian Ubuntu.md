@@ -5,7 +5,7 @@ Install all necessary tools:
     cd r2r-designer
     sudo apt-get install node
     sudo apt-get install npm
-    sudo apt-get install ruby-full rubygems1.8
+    sudo apt-get install ruby-full
     sudo ln -s /usr/bin/nodejs /usr/bin/node
     sudo ln -s /usr/bin/nodejs /usr/sbin/node
     sudo ln -s /usr/bin/nodejs /usr/sbin/nodejs
