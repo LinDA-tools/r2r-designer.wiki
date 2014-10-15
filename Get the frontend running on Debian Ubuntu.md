@@ -14,7 +14,7 @@ Get project from GitHub and deploy:
 
     git clone https://github.com/LinDA-tools/r2r-designer.git
     git checkout develop
-    npm install
+    sudo npm install
     bower install
 
 Run grunt server. This will start a page in your default browser.
