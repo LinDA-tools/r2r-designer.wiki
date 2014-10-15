@@ -3,12 +3,9 @@ Run the following lines in bash:
 Install all necessary tools:    
 
     cd r2r-designer
-    sudo apt-get install node
+    sudo apt-get install nodejs
     sudo apt-get install npm
     sudo apt-get install ruby-full
-    sudo ln -s /usr/bin/nodejs /usr/bin/node
-    sudo ln -s /usr/bin/nodejs /usr/sbin/node
-    sudo ln -s /usr/bin/nodejs /usr/sbin/nodejs
     sudo npm install -g bower
     sudo npm install -g grunt-cli
     sudo gem install compass
