@@ -1,0 +1,28 @@
+Run the following lines in bash:
+
+Install all necessary tools:    
+
+    sudo apt-get install nodejs
+    sudo apt-get install npm
+    sudo apt-get install ruby-full
+    sudo npm install -g bower
+    sudo npm install -g grunt-cli
+    sudo gem install compass
+
+To install Leiningen for the backend, simply download the Leiningen script and add the containng folder to your $PATH environment variable.
+
+    wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
+    export PATH=$PATH:/folder/to/your/lein/script/
+
+Get project from GitHub and deploy. Be sure you are in the right folder, e.g. "~/opt":
+
+    git clone https://github.com/LinDA-tools/r2r-designer.git
+    git checkout develop
+    sudo npm install
+    bower install
+
+Run Leiningen for the backend and grunt for the frontende. The latter will start a page in your default browser.
+
+    lein run
+    grunt serve
+    
