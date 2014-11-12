@@ -9,10 +9,10 @@ Install all necessary tools:
     sudo npm install -g grunt-cli
     sudo gem install compass
 
-To install Leiningen for the backend, simply download the Leiningen script and add the containng folder to your $PATH environment variable. 
+To install Leiningen for the backend, simply download the Leiningen script and add the containng folder to your $PATH environment variable. Running the script for the first time will install Leiningen.
 
     wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
-    export PATH=$PATH:/folder/to/your/lein/script/. Running the script for the first time will install Leiningen.
+    export PATH=$PATH:/folder/to/your/lein/script/. 
 
 Get project from GitHub and deploy. Be sure you chose an appropriate folder, e.g. "~/opt":
 
@@ -21,7 +21,7 @@ Get project from GitHub and deploy. Be sure you chose an appropriate folder, e.g
     sudo npm install
     bower install
 
-Run Leiningen for the backend and grunt for the frontende. The latter will start a page in your default browser.
+Run Leiningen for the backend and grunt for the frontend. The latter will start a page in your default browser.
 
     lein run
     grunt serve
