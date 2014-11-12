@@ -14,7 +14,7 @@ To install Leiningen for the backend, simply download the Leiningen script and a
     wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
     export PATH=$PATH:/folder/to/your/lein/script/
 
-Get project from GitHub and deploy. Be sure you are in the right folder, e.g. "~/opt":
+Get project from GitHub and deploy. Be sure you chose an appropriate folder, e.g. "~/opt":
 
     git clone https://github.com/LinDA-tools/r2r-designer.git
     git checkout develop
