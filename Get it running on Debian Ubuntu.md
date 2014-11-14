@@ -16,7 +16,8 @@ Install all necessary tools:
 To install Leiningen for the backend, simply download the Leiningen script and add the containng folder to your $PATH environment variable. Running the script for the first time will install Leiningen.
 
     wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
-    export PATH=$PATH:/folder/to/your/lein/script/. 
+    export PATH=$PATH:/folder/to/your/lein/script/
+    chmod a+x /folder/to/your/lein/script/lein
 
 Get project from GitHub and deploy. Be sure you chose an appropriate folder, e.g. "~/opt":
 
