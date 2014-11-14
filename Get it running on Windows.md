@@ -8,14 +8,14 @@ In case you want to build the tool by yourself, follow the steps in the list bel
 
 ---
 
-    CMD: gem install compass
-    CMD: npm install -g grunt-cli
-    CMD: npm install -g bower
-    CMD: gem update --system
-    CMD: gem install compass
-    GIT: git clone https://github.com/LinDA-tools/r2r-designer.git
-    GIT: npm install
-    GIT: bower install
+    [CMD]: gem install compass
+    [CMD]: npm install -g grunt-cli
+    [CMD]: npm install -g bower
+    [CMD]: gem update --system
+    [CMD]: gem install compass
+    [GIT]: git clone https://github.com/LinDA-tools/r2r-designer.git
+    [GIT]: npm install
+    [GIT]: bower install
 
 ---
 
