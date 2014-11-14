@@ -7,6 +7,7 @@ Install all necessary tools:
     sudo apt-get install ruby-full
     sudo npm install -g bower
     sudo npm install -g grunt-cli
+    gem update --system
     sudo gem install compass
 
 To install Leiningen for the backend, simply download the Leiningen script and add the containng folder to your $PATH environment variable. Running the script for the first time will install Leiningen.
