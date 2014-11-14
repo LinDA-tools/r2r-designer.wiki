@@ -3,6 +3,7 @@ Run the following lines in bash:
 Install all necessary tools:    
 
     sudo apt-get update
+    sudo apt-get install git
     sudo apt-get install nodejs
     sudo apt-get install npm
     sudo apt-get install ruby-full
