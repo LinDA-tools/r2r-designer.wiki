@@ -1,4 +1,4 @@
-Run the following lines in bash:
+To build the tool by yourself, please run the following lines in your terminal:
 
 Install all necessary tools:    
 
