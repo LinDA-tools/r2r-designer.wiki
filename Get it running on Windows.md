@@ -30,5 +30,5 @@ _Explanation:_
 
 _**[CMD]:** Run the succeeding comment in your window command line (cmd.exe)_
 
-_**[GIT]:** If you install Git on Windows, you will be provided with a separate Git-Shell. Open it and run the commands._
+_**[GIT]:** When you install Git on Windows, you will be provided with a separate Git-Shell. Open it and run the commands._
 
